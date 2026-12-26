@@ -10,6 +10,7 @@
   <a href="mailto:lucas.diassantana@gmail.com"><img src="https://img.shields.io/badge/Email-lucas.diassantana%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://pypi.org/project/hitgate"><img src="https://img.shields.io/pypi/v/hitgate?style=flat-square&logo=pypi&logoColor=white&label=PyPI" alt="hitgate on PyPI"/></a>
   <img src="https://img.shields.io/badge/English-C1-2b9348?style=flat-square" alt="English C1"/>
+  <a href="https://github.com/sponsors/LucasSantana-Dev"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Support-EA4AAA?logo=githubsponsors&logoColor=white&style=flat-square" alt="Support Lucas on GitHub Sponsors"/></a>
 </p>
 
 ---
